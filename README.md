@@ -1,3 +1,5 @@
+[![Codeberg](https://img.shields.io/badge/mirror-Codeberg-2185D0?logo=codeberg&logoColor=white)](https://codeberg.org/hakuxyz/ytop)
+
 # ytop
 
 <div align="center">
